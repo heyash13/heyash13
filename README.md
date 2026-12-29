@@ -1,6 +1,8 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="summary-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="summary-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="summary-dark.svg">
-  <img src="summary-light.svg" alt="Security contributions: 2 advisories accepted, 1 hardening fix merged, 2 pull requests open, 8 reports in private review" width="100%">
+  <img src="summary-light.svg" alt="14 security contributions across 10 open-source projects: 3 fixed upstream, 8 in private review, 3 open in public" width="100%">
 </picture>
 
 **Advisories accepted** (publication pending)
@@ -10,8 +12,9 @@
 **Hardening from my reports** (no CVE)
 - [latchset/jwcrypto#404](https://github.com/latchset/jwcrypto/pull/404): stricter JWT claim validation, merged Oct 2026
 
-**Pull requests**
+**Pull requests and proposals**
 - [fossar/selfoss#1698](https://github.com/fossar/selfoss/pull/1698): SSRF protection for server-side URL fetches
 - [cisco-ai-defense/mcp-scanner#430](https://github.com/cisco-ai-defense/mcp-scanner/pull/430): keep tool descriptions for readiness checks
+- [microsoft/PyRIT#5759](https://github.com/microsoft/PyRIT/issues/5759): proposal to add Deceptive Delight as a multi-turn attack technique
 
-Reports still in private review are counted but not named until the maintainers publish them.
+<sub>Reports in private review are counted but not named until the maintainers publish them. Reports closed without a fix are not counted. Logos belong to their respective projects, which I contribute to independently.</sub>
