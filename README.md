@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="summary-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="summary-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="summary-dark.svg">
-  <img src="summary-light.svg" alt="14 security contributions across 10 open-source projects: 3 fixed upstream, 8 in private review, 3 open in public" width="100%">
+  <img src="summary-light.svg" alt="15 security contributions across 11 open-source projects: 3 fixed upstream, 8 in private review, 4 open in public" width="100%">
 </picture>
 
 **Advisories accepted** (publication pending)
@@ -14,6 +14,7 @@
 
 **Pull requests and proposals**
 - [fossar/selfoss#1698](https://github.com/fossar/selfoss/pull/1698): SSRF protection for server-side URL fetches
+- [go-shiori/shiori#1234](https://github.com/go-shiori/shiori/pull/1234): SSRF guard for the bookmark downloader
 - [cisco-ai-defense/mcp-scanner#430](https://github.com/cisco-ai-defense/mcp-scanner/pull/430): keep tool descriptions for readiness checks
 - [microsoft/PyRIT#5759](https://github.com/microsoft/PyRIT/issues/5759): proposal to add Deceptive Delight as a multi-turn attack technique
 
