@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 522" width="840" height="522" role="img" aria-labelledby="t"><title id="t">Security contributions: 2 advisories accepted, 1 hardening fix merged, 2 pull requests open, 8 reports in private review</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="839" height="521" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="40" font-size="21" font-weight="600" fill="#1f2328">Security contributions</text>
+<rect x="24" y="60" width="189" height="104" rx="8" fill="#f6f8fa"/><text x="40" y="112" font-size="42" font-weight="700" fill="#1a7f37">2</text><text x="40" y="144" font-size="14.5" fill="#59636e">advisories accepted</text>
+<rect x="225" y="60" width="189" height="104" rx="8" fill="#f6f8fa"/><text x="241" y="112" font-size="42" font-weight="700" fill="#8250df">1</text><text x="241" y="144" font-size="14.5" fill="#59636e">hardening fix merged</text>
+<rect x="426" y="60" width="189" height="104" rx="8" fill="#f6f8fa"/><text x="442" y="112" font-size="42" font-weight="700" fill="#0969da">2</text><text x="442" y="144" font-size="14.5" fill="#59636e">pull requests open</text>
+<rect x="627" y="60" width="189" height="104" rx="8" fill="#f6f8fa"/><text x="643" y="112" font-size="42" font-weight="700" fill="#9a6700">8</text><text x="643" y="144" font-size="14.5" fill="#59636e">reports in private review</text>
+<text x="24" y="213" font-size="17" font-weight="600" fill="#1f2328">authlib/joserfc</text><text x="24" y="235" font-size="15" fill="#59636e">JWS/JWE critical-header integrity bypass · High</text>
+<rect x="686" y="202" width="130" height="30" rx="15" fill="none" stroke="#1a7f37"/><text x="751" y="222" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1a7f37">Fixed in 1.8.0</text>
+<path d="M24 248H816" stroke="#d1d9e0"/>
+<text x="24" y="275" font-size="17" font-weight="600" fill="#1f2328">authlib/joserfc</text><text x="24" y="297" font-size="15" fill="#59636e">JWT claim-validation bypass · Moderate</text>
+<rect x="686" y="264" width="130" height="30" rx="15" fill="none" stroke="#1a7f37"/><text x="751" y="284" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1a7f37">Fixed in 1.8.0</text>
+<path d="M24 310H816" stroke="#d1d9e0"/>
+<text x="24" y="337" font-size="17" font-weight="600" fill="#1f2328">latchset/jwcrypto</text><text x="24" y="359" font-size="15" fill="#59636e">Stricter JWT claim validation · hardening, no CVE</text>
+<rect x="686" y="326" width="130" height="30" rx="15" fill="none" stroke="#8250df"/><text x="751" y="346" font-size="14.5" font-weight="600" text-anchor="middle" fill="#8250df">Fix merged</text>
+<path d="M24 372H816" stroke="#d1d9e0"/>
+<text x="24" y="399" font-size="17" font-weight="600" fill="#1f2328">fossar/selfoss</text><text x="24" y="421" font-size="15" fill="#59636e">SSRF protection for server-side URL fetches</text>
+<rect x="686" y="388" width="130" height="30" rx="15" fill="none" stroke="#0969da"/><text x="751" y="408" font-size="14.5" font-weight="600" text-anchor="middle" fill="#0969da">PR open</text>
+<path d="M24 434H816" stroke="#d1d9e0"/>
+<text x="24" y="461" font-size="17" font-weight="600" fill="#1f2328">cisco-ai-defense/mcp-scanner</text><text x="24" y="483" font-size="15" fill="#59636e">Keep tool descriptions for readiness checks</text>
+<rect x="686" y="450" width="130" height="30" rx="15" fill="none" stroke="#0969da"/><text x="751" y="470" font-size="14.5" font-weight="600" text-anchor="middle" fill="#0969da">PR open</text>
+</svg>
