@@ -10,7 +10,16 @@
 - **[jwcrypto](https://github.com/latchset/jwcrypto/pull/404)**: stricter JWT claim checks, merged after my report
 
 #### Merged pull requests
-- **baremetal.llm**: JSON model manifest ([#17](https://github.com/quanliew28/baremetal.llm/pull/17)), CI flag for refused benchmarks ([#16](https://github.com/quanliew28/baremetal.llm/pull/16)), simpler option syntax ([#15](https://github.com/quanliew28/baremetal.llm/pull/15))
+<a href="https://github.com/quanliew28/baremetal.llm"><img align="right" width="150" src="https://raw.githubusercontent.com/quanliew28/baremetal.llm/main/docs/hardware/alioth-stage1-first-boot.jpg" alt="A POCO F3 phone showing the baremetal.llm kernel's first-boot screen"></a>
+
+**[baremetal.llm](https://github.com/quanliew28/baremetal.llm)** boots a phone straight into a language model, with no Android, Linux or libc. A `no_std` Rust kernel loads into RAM over USB, starts all 8 ARM64 cores of a POCO F3, draws its own chat screen and runs GGUF models with NEON-optimised code. The project reports 26.5 tokens/s with Qwen3.5 0.8B.
+
+I contributed to its host-side tools:
+- **[#17](https://github.com/quanliew28/baremetal.llm/pull/17)** `bmllm info --json`: exports a model's metadata, tensor table and platform details as JSON
+- **[#16](https://github.com/quanliew28/baremetal.llm/pull/16)** `benchcmp --fail-on-refusal`: makes CI fail when two benchmarks can't be validly compared
+- **[#15](https://github.com/quanliew28/baremetal.llm/pull/15)** `benchcmp`: accepts `--flag=value` options
+
+<br clear="right">
 
 #### Open
 - **[Microsoft PyRIT](https://github.com/microsoft/PyRIT/issues/5759)**: proposal for a new multi-turn AI attack technique
