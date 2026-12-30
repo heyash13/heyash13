@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 50" width="142" height="50" role="img" aria-labelledby="t"><title id="t">Private reports: 8 in review</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}@media (prefers-reduced-motion:no-preference){
-.c{animation:in .5s ease-out 1.06s both}
-.b{stroke-dasharray:46 330;animation:beam 6s linear -5.25s infinite}
-.p{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out 1.4s infinite}
-.r{animation:redact 3s ease-in-out infinite}
-@keyframes in{from{opacity:0;transform:translateY(8px)}}
-@keyframes beam{to{stroke-dashoffset:-376}}
-@keyframes ping{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(2.6);opacity:0}}
-@keyframes redact{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.55)}}}</style><g class="c"><rect x="1" y="1" width="140" height="48" rx="9" fill="#f6f8fa" stroke="#d1d9e0"/><rect class="b" x="1" y="1" width="140" height="48" rx="9" fill="none" stroke="#257de0" stroke-width="1.6" stroke-dasharray="0 376"/><rect x="10" y="11" width="28" height="28" rx="6" fill="#257de0"/><path d="M19 24v-3a5 5 0 0 1 10 0v3M17.500 24h13v8.500h-13z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><rect class="r" style="transform-origin:46px 0" x="46" y="13" width="72" height="9" rx="2" fill="#59636e"/><circle cx="50" cy="34" r="3.5" fill="#257de0"/><text x="58" y="38" font-size="12" fill="#59636e">8 in review</text></g></svg>
