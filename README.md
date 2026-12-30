@@ -7,7 +7,7 @@
 
 #### Security fixes
 - **[Authlib joserfc](https://github.com/authlib/joserfc/releases/tag/1.8.0)**: two advisories, a signed-header bypass (High) and a JWT claim-validation bypass (Moderate), fixed in 1.8.0
-- **[jwcrypto](https://github.com/latchset/jwcrypto/pull/404)**: stricter JWT claim checks, merged after my report (no CVE)
+- **[jwcrypto](https://github.com/latchset/jwcrypto/pull/404)**: stricter JWT claim checks, merged after my report
 
 #### Merged pull requests
 - **baremetal.llm**: JSON model manifest ([#17](https://github.com/quanliew28/baremetal.llm/pull/17)), CI flag for refused benchmarks ([#16](https://github.com/quanliew28/baremetal.llm/pull/16)), simpler option syntax ([#15](https://github.com/quanliew28/baremetal.llm/pull/15))
